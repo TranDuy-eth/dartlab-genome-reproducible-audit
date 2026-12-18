@@ -1,0 +1,801 @@
+{
+  "python_version": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "push_sum_experiments": [
+    {
+      "name": "topo_strongly_connected_cycle_10_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000465,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 0.021411652698221317,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 4.478588347301779,
+        "max_est": 4.521411652698221,
+        "max_error": 0.021411652698221317,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "topo_strongly_connected_complete_10_steps100",
+      "status": "OK",
+      "elapsed_s": 0.001334,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 1.7763568394002505e-15,
+        "weight_error": 1.7763568394002505e-15,
+        "mass_error": 7.105427357601002e-15
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 4.500000000000002,
+        "max_est": 4.500000000000002,
+        "max_error": 1.7763568394002505e-15,
+        "mass_error": 7.105427357601002e-15,
+        "weight_error": 1.7763568394002505e-15
+      }
+    },
+    {
+      "name": "topo_weakly_connected_line_sink_10_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000363,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 4.5,
+        "weight_error": 5.329070518200751e-15,
+        "mass_error": 7.105427357601002e-15
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 0.0,
+        "max_est": 4.500000000000002,
+        "max_error": 4.5,
+        "mass_error": 7.105427357601002e-15,
+        "weight_error": 5.329070518200751e-15
+      }
+    },
+    {
+      "name": "topo_sink_hub_star_in_10_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000377,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 4.5,
+        "weight_error": 1.4210854715202004e-14,
+        "mass_error": 4.973799150320701e-14
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 1.0,
+        "max_est": 9.0,
+        "max_error": 4.5,
+        "mass_error": 4.973799150320701e-14,
+        "weight_error": 1.4210854715202004e-14
+      }
+    },
+    {
+      "name": "topo_source_hub_star_out_10_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000371,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 4.5,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 0.0,
+        "max_est": 8.1,
+        "max_error": 4.5,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "topo_undirected_star_10_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000482,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 1.7763568394002505e-15,
+        "weight_error": 8.881784197001252e-15,
+        "mass_error": 2.1316282072803006e-14
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 4.500000000000001,
+        "max_est": 4.500000000000002,
+        "max_error": 1.7763568394002505e-15,
+        "mass_error": 2.1316282072803006e-14,
+        "weight_error": 8.881784197001252e-15
+      }
+    },
+    {
+      "name": "topo_bipartite_k5_5_undirected_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000865,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 2.6645352591003757e-15,
+        "weight_error": 1.7763568394002505e-15,
+        "mass_error": 0.0
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 4.499999999999999,
+        "max_est": 4.500000000000003,
+        "max_error": 2.6645352591003757e-15,
+        "mass_error": 0.0,
+        "weight_error": 1.7763568394002505e-15
+      }
+    },
+    {
+      "name": "topo_barbell_2x5_bridge_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000771,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 0.006803010933350784,
+        "weight_error": 1.7763568394002505e-15,
+        "mass_error": 7.105427357601002e-15
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 4.493196989066649,
+        "max_est": 4.506803010933351,
+        "max_error": 0.006803010933350784,
+        "mass_error": 7.105427357601002e-15,
+        "weight_error": 1.7763568394002505e-15
+      }
+    },
+    {
+      "name": "topo_disconnected_2_cycles_5_steps100",
+      "status": "OK",
+      "elapsed_s": 0.000389,
+      "output": {
+        "initial_mean": 4.5,
+        "max_error": 2.500000001011002,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 4.5,
+      "summary": {
+        "min_est": 1.9999999989889978,
+        "max_est": 7.000000001011002,
+        "max_error": 2.500000001011002,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "bipartite_k2_2_steps1",
+      "status": "OK",
+      "elapsed_s": 1.2e-05,
+      "output": {
+        "estimates": [
+          6.666666666666667,
+          6.666666666666667,
+          3.3333333333333335,
+          3.3333333333333335
+        ],
+        "initial_mean": 5.0,
+        "max_error": 1.666666666666667,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 5.0
+    },
+    {
+      "name": "bipartite_k2_2_steps2",
+      "status": "OK",
+      "elapsed_s": 1.2e-05,
+      "output": {
+        "estimates": [
+          4.444444444444445,
+          4.444444444444445,
+          5.555555555555555,
+          5.555555555555555
+        ],
+        "initial_mean": 5.0,
+        "max_error": 0.5555555555555554,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 5.0
+    },
+    {
+      "name": "bipartite_k2_2_steps5",
+      "status": "OK",
+      "elapsed_s": 1.7e-05,
+      "output": {
+        "estimates": [
+          5.020576131687243,
+          5.020576131687243,
+          4.9794238683127565,
+          4.9794238683127565
+        ],
+        "initial_mean": 5.0,
+        "max_error": 0.020576131687243482,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 5.0
+    },
+    {
+      "name": "bipartite_k2_2_steps10",
+      "status": "OK",
+      "elapsed_s": 2.7e-05,
+      "output": {
+        "estimates": [
+          4.999915324560957,
+          4.999915324560957,
+          5.000084675439042,
+          5.000084675439042
+        ],
+        "initial_mean": 5.0,
+        "max_error": 8.467543904266961e-05,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 5.0
+    },
+    {
+      "name": "bipartite_k2_2_steps20",
+      "status": "OK",
+      "elapsed_s": 4.8e-05,
+      "output": {
+        "estimates": [
+          4.999999998566014,
+          4.999999998566014,
+          5.000000001433985,
+          5.000000001433985
+        ],
+        "initial_mean": 5.0,
+        "max_error": 1.4339862630663447e-09,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 5.0
+    },
+    {
+      "name": "bipartite_k2_2_steps50",
+      "status": "OK",
+      "elapsed_s": 0.00011,
+      "output": {
+        "estimates": [
+          4.999999999999999,
+          4.999999999999999,
+          5.0,
+          5.0
+        ],
+        "initial_mean": 5.0,
+        "max_error": 8.881784197001252e-16,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_mean": 5.0
+    },
+    {
+      "name": "underflow_2node_sink_steps929",
+      "status": "OK",
+      "elapsed_s": 0.000749,
+      "output": {
+        "estimates": [
+          10.0,
+          5.0
+        ],
+        "initial_mean": 5.0,
+        "max_error": 5.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_node0_est": 10.0,
+      "expected_node1_est": 5.0
+    },
+    {
+      "name": "underflow_2node_sink_steps930",
+      "status": "OK",
+      "elapsed_s": 0.000762,
+      "output": {
+        "estimates": [
+          10.0,
+          5.0
+        ],
+        "initial_mean": 5.0,
+        "max_error": 5.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "expected_node0_est": 10.0,
+      "expected_node1_est": 5.0
+    },
+    {
+      "name": "underflow_2node_sink_steps931",
+      "status": "ERROR",
+      "elapsed_s": 0.000997,
+      "error_type": "ValueError",
+      "error_msg": "Consensus weights underflow"
+    },
+    {
+      "name": "underflow_128_source_steps132",
+      "status": "OK",
+      "elapsed_s": 0.005874,
+      "output": {
+        "initial_mean": 1.0,
+        "max_error": 0.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "summary": {
+        "max_error": 0.0,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "underflow_128_source_steps133",
+      "status": "ERROR",
+      "elapsed_s": 0.005954,
+      "error_type": "ValueError",
+      "error_msg": "Consensus weights underflow"
+    },
+    {
+      "name": "cancel_order_pos_tiny_neg",
+      "status": "OK",
+      "elapsed_s": 4.6e-05,
+      "output": {
+        "initial_mean": 3.3333333333333337e-10,
+        "max_error": 3.3333333333333337e-10,
+        "weight_error": 0.0,
+        "mass_error": 1e-09
+      },
+      "exact_analytical_mean": 3.3333333333333337e-10,
+      "summary": {
+        "initial_mean_reported": 3.3333333333333337e-10,
+        "est_0": 0.0,
+        "max_error_reported": 3.3333333333333337e-10,
+        "true_max_error_vs_exact": 3.3333333333333337e-10,
+        "mass_error": 1e-09,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "cancel_order_pos_neg_tiny",
+      "status": "OK",
+      "elapsed_s": 4.1e-05,
+      "output": {
+        "initial_mean": 3.3333333333333337e-10,
+        "max_error": 0.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "exact_analytical_mean": 3.3333333333333337e-10,
+      "summary": {
+        "initial_mean_reported": 3.3333333333333337e-10,
+        "est_0": 3.3333333333333337e-10,
+        "max_error_reported": 0.0,
+        "true_max_error_vs_exact": 0.0,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "cancel_order_pos_1_neg",
+      "status": "OK",
+      "elapsed_s": 4.4e-05,
+      "output": {
+        "initial_mean": 0.3333333333333333,
+        "max_error": 1.986821490662649e-08,
+        "weight_error": 0.0,
+        "mass_error": 5.960464477539063e-08
+      },
+      "exact_analytical_mean": 0.3333333333333333,
+      "summary": {
+        "initial_mean_reported": 0.3333333333333333,
+        "est_0": 0.3333333134651184,
+        "max_error_reported": 1.986821490662649e-08,
+        "true_max_error_vs_exact": 1.986821490662649e-08,
+        "mass_error": 5.960464477539063e-08,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "cancel_order_pos_neg_1",
+      "status": "OK",
+      "elapsed_s": 4.3e-05,
+      "output": {
+        "initial_mean": 0.3333333333333333,
+        "max_error": 0.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "exact_analytical_mean": 0.3333333333333333,
+      "summary": {
+        "initial_mean_reported": 0.3333333333333333,
+        "est_0": 0.3333333333333333,
+        "max_error_reported": 0.0,
+        "true_max_error_vs_exact": 0.0,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "cancel_2node_pos_neg_tiny_pair",
+      "status": "OK",
+      "elapsed_s": 2.4e-05,
+      "output": {
+        "initial_mean": 0.0,
+        "max_error": 0.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "exact_analytical_mean": 5e-10,
+      "summary": {
+        "initial_mean_reported": 0.0,
+        "est_0": 0.0,
+        "max_error_reported": 0.0,
+        "true_max_error_vs_exact": 5e-10,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "cancel_128_1e9_and_127_1e_9",
+      "status": "OK",
+      "elapsed_s": 0.001011,
+      "output": {
+        "initial_mean": 7812500.000000001,
+        "max_error": 168384552.00195312,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      },
+      "exact_analytical_mean": 7812500.000000001,
+      "summary": {
+        "initial_mean_reported": 7812500.000000001,
+        "est_0": 953.67431640725,
+        "max_error_reported": 168384552.00195312,
+        "true_max_error_vs_exact": 168384552.00195312,
+        "mass_error": 0.0,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "slow_mix_c128_steps1000",
+      "status": "OK",
+      "elapsed_s": 0.046259,
+      "output": {
+        "initial_mean": 63.5,
+        "max_error": 31.74228699133323,
+        "weight_error": 0.0,
+        "mass_error": 9.094947017729282e-13
+      },
+      "expected_mean": 63.5,
+      "summary": {
+        "max_error": 31.74228699133323,
+        "mass_error": 9.094947017729282e-13,
+        "weight_error": 0.0
+      }
+    },
+    {
+      "name": "slow_mix_barbell64_steps1000",
+      "status": "OK",
+      "elapsed_s": 0.229786,
+      "output": {
+        "initial_mean": 50.0,
+        "max_error": 7.94341563325132,
+        "weight_error": 4.263256414560601e-14,
+        "mass_error": 1.9099388737231493e-11
+      },
+      "expected_mean": 50.0,
+      "summary": {
+        "max_error": 7.94341563325132,
+        "mass_error": 1.9099388737231493e-11,
+        "weight_error": 4.263256414560601e-14
+      }
+    },
+    {
+      "name": "duplicate_dedup_comparison",
+      "dup": {
+        "name": "duplicate_and_self_loop_dedup",
+        "status": "OK",
+        "elapsed_s": 6.7e-05,
+        "output": {
+          "estimates": [
+            5.0,
+            5.0
+          ],
+          "initial_mean": 5.0,
+          "max_error": 0.0,
+          "weight_error": 0.0,
+          "mass_error": 0.0
+        }
+      },
+      "clean": {
+        "name": "duplicate_reference_clean",
+        "status": "OK",
+        "elapsed_s": 1.2e-05,
+        "output": {
+          "estimates": [
+            5.0,
+            5.0
+          ],
+          "initial_mean": 5.0,
+          "max_error": 0.0,
+          "weight_error": 0.0,
+          "mass_error": 0.0
+        }
+      }
+    },
+    {
+      "name": "val_out_of_range_edge_neg",
+      "status": "ERROR",
+      "elapsed_s": 9e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid directed edge"
+    },
+    {
+      "name": "val_out_of_range_edge_n",
+      "status": "ERROR",
+      "elapsed_s": 4e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid directed edge"
+    },
+    {
+      "name": "val_bool_in_edge",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid directed edge"
+    },
+    {
+      "name": "val_bool_in_initial",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    {
+      "name": "val_nan_initial",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    {
+      "name": "val_inf_initial",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    {
+      "name": "val_gt_1e9_initial",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    {
+      "name": "val_steps_0",
+      "status": "ERROR",
+      "elapsed_s": 3e-06,
+      "error_type": "ValueError",
+      "error_msg": "Consensus budget exceeded"
+    },
+    {
+      "name": "val_n_129",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Expected a finite numeric vector with magnitude at most 1e9"
+    },
+    {
+      "name": "val_edges_4097",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Consensus budget exceeded"
+    },
+    {
+      "name": "val_list_subclass_edge",
+      "status": "OK",
+      "elapsed_s": 1e-05,
+      "output": {
+        "estimates": [
+          0.0,
+          6.666666666666667
+        ],
+        "initial_mean": 5.0,
+        "max_error": 5.0,
+        "weight_error": 0.0,
+        "mass_error": 0.0
+      }
+    }
+  ],
+  "connectivity_experiments": [
+    {
+      "name": "stress_10000_nodes_100000_edges",
+      "status": "OK",
+      "elapsed_s": 0.05362,
+      "output": {
+        "component_sizes": [
+          10000
+        ],
+        "largest_component_fraction_original": 1.0,
+        "scope": "undirected static connectivity, not service availability"
+      }
+    },
+    {
+      "name": "stress_10000_star_remove_center",
+      "status": "OK",
+      "elapsed_s": 0.006214,
+      "output": {
+        "largest_component_fraction_original": 0.0001,
+        "scope": "undirected static connectivity, not service availability"
+      },
+      "summary": {
+        "num_components": 9999,
+        "first_5_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "largest_component_fraction_original": 0.0001
+      }
+    },
+    {
+      "name": "stress_10000_path_remove_every_100th",
+      "status": "OK",
+      "elapsed_s": 0.007503,
+      "output": {
+        "largest_component_fraction_original": 0.0099,
+        "scope": "undirected static connectivity, not service availability"
+      },
+      "summary": {
+        "num_components": 100,
+        "unique_sizes": [
+          99
+        ],
+        "largest_component_fraction_original": 0.0099,
+        "expected_fraction": 0.0099
+      }
+    },
+    {
+      "name": "stress_10000_all_removed",
+      "status": "OK",
+      "elapsed_s": 0.005444,
+      "output": {
+        "component_sizes": [],
+        "largest_component_fraction_original": 0.0,
+        "scope": "undirected static connectivity, not service availability"
+      }
+    },
+    {
+      "name": "conn_self_loops_and_duplicates",
+      "status": "OK",
+      "elapsed_s": 1.4e-05,
+      "output": {
+        "component_sizes": [
+          2,
+          2,
+          1
+        ],
+        "largest_component_fraction_original": 0.4,
+        "scope": "undirected static connectivity, not service availability"
+      }
+    },
+    {
+      "name": "conn_empty_edges_n5",
+      "status": "OK",
+      "elapsed_s": 5e-06,
+      "output": {
+        "component_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "largest_component_fraction_original": 0.2,
+        "scope": "undirected static connectivity, not service availability"
+      }
+    },
+    {
+      "name": "conn_fraction_precision_n3",
+      "status": "OK",
+      "elapsed_s": 4e-06,
+      "output": {
+        "component_sizes": [
+          1,
+          1
+        ],
+        "largest_component_fraction_original": 0.3333333333333333,
+        "scope": "undirected static connectivity, not service availability"
+      }
+    },
+    {
+      "name": "conn_val_nodes_0",
+      "status": "ERROR",
+      "elapsed_s": 4e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph"
+    },
+    {
+      "name": "conn_val_nodes_10001",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph"
+    },
+    {
+      "name": "conn_val_nodes_bool",
+      "status": "ERROR",
+      "elapsed_s": 0.0,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph input"
+    },
+    {
+      "name": "conn_val_removed_none",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph input"
+    },
+    {
+      "name": "conn_val_removed_neg",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph"
+    },
+    {
+      "name": "conn_val_removed_oob",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph"
+    },
+    {
+      "name": "conn_val_removed_bool",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Integer endpoints required"
+    },
+    {
+      "name": "conn_val_removed_dups_10001",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Graph budget"
+    },
+    {
+      "name": "conn_val_edges_100001",
+      "status": "ERROR",
+      "elapsed_s": 0.0,
+      "error_type": "ValueError",
+      "error_msg": "Graph budget"
+    },
+    {
+      "name": "conn_val_edge_oob",
+      "status": "ERROR",
+      "elapsed_s": 2e-06,
+      "error_type": "ValueError",
+      "error_msg": "Invalid graph"
+    },
+    {
+      "name": "conn_val_edge_tuple",
+      "status": "ERROR",
+      "elapsed_s": 1e-06,
+      "error_type": "ValueError",
+      "error_msg": "Integer endpoints required"
+    }
+  ]
+}

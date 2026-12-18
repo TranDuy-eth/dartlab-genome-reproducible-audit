@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "bounty": "POIDH Base #1618 / Bounty #002",
+    "repo": "https://github.com/ivxxbeats/DartLab-Genome",
+    "commit": "78a6f732eda6d52d86aaa8a5120b6523e04975b1",
+    "os": "Windows-10-10.0.19044-SP0",
+    "python": "3.14.3",
+    "cwd": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\dartlab-genome-1617\\engines\\six-engine-preview"
+  },
+  "benchmarks": {
+    "task1_regret_matching": {
+      "exact_value": 1.0,
+      "baseline": {
+        "method": "uncalibrated_uniform_mix",
+        "duality_gap": 0.833333,
+        "value_error": 0.083333,
+        "runtime_ms": 0.0148,
+        "error": null
+      },
+      "genome": {
+        "method": "regret_matching.regret(steps=10000)",
+        "lower_value": 0.966676,
+        "upper_value": 1.000858,
+        "duality_gap": 0.034182,
+        "value_error": 0.016233,
+        "row_policy": [
+          0.593335,
+          0.406665
+        ],
+        "runtime_ms": 41.382,
+        "error": null
+      }
+    },
+    "task2_push_sum": {
+      "exact_mean": 10.0,
+      "baseline": {
+        "method": "10_step_push_sum",
+        "max_error": 0.486223,
+        "runtime_ms": 0.0324,
+        "error": null
+      },
+      "genome": {
+        "method": "push_sum.push_sum(steps=200)",
+        "max_error": 5.329070518200751e-15,
+        "weight_error": 2.6645352591003757e-15,
+        "mass_error": 0.0,
+        "runtime_ms": 0.4577,
+        "error": null
+      }
+    },
+    "task3_ramsey_r33": {
+      "exact_truth": {
+        "K5": "COUNTEREXAMPLE (triangle-free 2-coloring exists)",
+        "K6": "EXHAUSTED (R(3,3)=6)"
+      },
+      "baseline": {
+        "method": "greedy_sequential_edge_coloring",
+        "K5_result": {
+          "status": "FAILED_GREEDY",
+          "triangle_free": false,
+          "edges_colored": 7
+        },
+        "K5_runtime_ms": 0.0222,
+        "K6_result": {
+          "status": "FAILED_GREEDY",
+          "triangle_free": false,
+          "edges_colored": 9
+        },
+        "K6_runtime_ms": 0.0163
+      },
+      "genome": {
+        "method": "ramsey.ramsey",
+        "K5_status": "COUNTEREXAMPLE",
+        "K5_colourings_examined": 111,
+        "K5_runtime_ms": 0.0609,
+        "K6_status": "EXHAUSTED",
+        "K6_colourings_examined": 16384,
+        "K6_runtime_ms": 6.4245
+      }
+    },
+    "task4_causal_simpson": {
+      "exact_ate": -1.0,
+      "baseline": {
+        "method": "naive_diff_in_means",
+        "estimate": 5.4,
+        "abs_error": 6.4,
+        "sign_reversed": true,
+        "runtime_ms": 0.021,
+        "error": null
+      },
+      "genome": {
+        "method": "causal.estimate(adjust=['z'])",
+        "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+        "estimate": -1.0,
+        "ipw": -1.0,
+        "abs_error": 0.0,
+        "runtime_ms": 1.2637,
+        "error": null
+      }
+    },
+    "task5_queue_mm1": {
+      "exact_heavy_traffic_W_s": 999999.9999712444,
+      "baseline": {
+        "method": "naive_float_division_unguarded",
+        "heavy_traffic_W_s": 999999.9999712444,
+        "heavy_traffic_rel_err": 0.0,
+        "heavy_traffic_ms": 0.0014,
+        "boundary_rho_1_error": "ZeroDivisionError: division by zero",
+        "boundary_rho_1_ms": 0.0055,
+        "supercritical_rho_1_5_W_s": -2.0
+      },
+      "genome": {
+        "method": "queue_mm1.queue",
+        "heavy_traffic_W_s": 999999.9999712444,
+        "heavy_traffic_stable": true,
+        "heavy_traffic_rel_err": 0.0,
+        "heavy_traffic_ms": 0.0052,
+        "boundary_rho_1_stable": false,
+        "boundary_rho_1_W_s": null,
+        "boundary_rho_1_ms": 0.002,
+        "supercritical_rho_1_5_stable": false,
+        "supercritical_rho_1_5_W_s": null
+      }
+    }
+  },
+  "integration_blockers": {
+    "blocker1_windows_python_alias": {
+      "shutil_which_python": "C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\python.EXE",
+      "python_version_rc": 0,
+      "python_version_output": "Python 3.14.3",
+      "active_sys_executable": "C:\\Users\\Admin\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "active_python_version": "3.14.3",
+      "is_store_alias_trap": false
+    },
+    "blocker2_no_packaging_or_schema": {
+      "has_pyproject_toml": false,
+      "has_setup_py": false,
+      "json_schema_files": [],
+      "import_from_repo_root_rc": 1,
+      "import_from_repo_root_stderr": "ModuleNotFoundError: No module named 'regret_matching'"
+    },
+    "blocker3_causal_rct_and_near_positivity": {
+      "pure_rct_empty_edges_result": {
+        "status": "ABSTAIN",
+        "reason": "unknown node"
+      },
+      "near_positivity_e_0_001_result": {
+        "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+        "method": "backdoor",
+        "adjust": [
+          "z"
+        ],
+        "estimate": 501.0,
+        "ipw": 501.0,
+        "scope": "sample distribution under declared DAG and assumptions only"
+      }
+    },
+    "blocker4_numerical_and_budget_traps": {
+      "push_sum_order_1_mass_error": 0.0,
+      "push_sum_order_1_max_error": 5.551115123125783e-17,
+      "push_sum_order_2_mass_error": 0.0,
+      "push_sum_order_2_max_error": 5.551115123125783e-17,
+      "regret_mixed_scale_1e9_duality_gap": 49999.99995,
+      "regret_mixed_scale_lower_value": 5e-05,
+      "regret_mixed_scale_upper_value": 50000.0
+    }
+  }
+}

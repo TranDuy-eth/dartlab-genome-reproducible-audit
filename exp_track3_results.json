@@ -1,0 +1,151 @@
+{
+  "simpsons_paradox": {
+    "true_ate": 2.0,
+    "naive_diff_in_means": -14.0,
+    "adjusted_result": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [
+        "z"
+      ],
+      "estimate": 2.0,
+      "ipw": 2.0,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    },
+    "unadjusted_result": {
+      "status": "ABSTAIN",
+      "reason": "open backdoor"
+    }
+  },
+  "collider_and_mbias_traps": {
+    "mbias_unadjusted": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [],
+      "estimate": 3.0,
+      "ipw": 3.0,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    },
+    "mbias_adjust_undeclared_collider": {
+      "status": "ABSTAIN",
+      "reason": "open backdoor"
+    },
+    "mbias_adjust_collider_descendant": {
+      "status": "ABSTAIN",
+      "reason": "open backdoor"
+    },
+    "post_treatment_undeclared_collider": {
+      "status": "ABSTAIN",
+      "reason": "post-treatment adjustment"
+    },
+    "undeclared_mediator_adjust": {
+      "status": "ABSTAIN",
+      "reason": "post-treatment adjustment"
+    },
+    "harmless_disconnected_collider": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [
+        "c"
+      ]
+    }
+  },
+  "positivity_and_strata": {
+    "near_positivity_e_0001": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [
+        "z"
+      ],
+      "estimate": 53.0,
+      "ipw": 53.0,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    },
+    "empirical_positivity_violation": {
+      "status": "ABSTAIN",
+      "reason": "empirical positivity violation"
+    },
+    "unseen_stratum_z2_omitted": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [
+        "z"
+      ],
+      "estimate": 3.0,
+      "ipw": 3.0,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    }
+  },
+  "eight_var_boundary": {
+    "adjust_8_vars": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [
+        "z0",
+        "z1",
+        "z2",
+        "z3",
+        "z4",
+        "z5",
+        "z6",
+        "z7"
+      ],
+      "estimate": 5.0,
+      "ipw": 5.0,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    },
+    "adjust_9_vars": {
+      "status": "ABSTAIN",
+      "reason": "graph budget"
+    }
+  },
+  "outcome_1e12_cancellation": {
+    "alternating_1e12_minus1_plus_0_25": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [],
+      "estimate": 0.25,
+      "ipw": 0.25,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    },
+    "float_1e12_minus_1e_4_input": {
+      "y_t1_repr": 999999999999.9999,
+      "result": {
+        "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+        "method": "backdoor",
+        "adjust": [],
+        "estimate": -0.0001220703125,
+        "ipw": -0.0001220703125,
+        "scope": "sample distribution under declared DAG and assumptions only"
+      }
+    },
+    "exact_1e12_bounds": {
+      "status": "IDENTIFIED_UNDER_ASSUMPTIONS",
+      "method": "backdoor",
+      "adjust": [],
+      "estimate": 2000000000000.0,
+      "ipw": 2000000000000.0,
+      "scope": "sample distribution under declared DAG and assumptions only"
+    },
+    "over_1e12_raises": "binary treatment and finite outcome required"
+  },
+  "api_and_abstention_checks": {
+    "missing_confounders": "ValueError: Invalid node list: confounders",
+    "empty_edges_isolated_ty": {
+      "status": "ABSTAIN",
+      "reason": "unknown node"
+    },
+    "reverse_temporal_order": {
+      "status": "ABSTAIN",
+      "reason": "reverse temporal order"
+    },
+    "cycle": {
+      "status": "ABSTAIN",
+      "reason": "cycle"
+    },
+    "bool_rejection": {
+      "bool_t": "binary treatment and finite outcome required",
+      "bool_y": "binary treatment and finite outcome required"
+    }
+  }
+}

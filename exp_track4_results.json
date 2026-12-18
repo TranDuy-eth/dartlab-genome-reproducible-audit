@@ -1,0 +1,789 @@
+{
+  "environment": {
+    "python_version": "3.12.9 (tags/v3.12.9:fdb8142, Feb  4 2025, 15:27:58) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19044-SP0",
+    "os": "Windows 10 (10.0.19044)",
+    "git_head": "78a6f732eda6d52d86aaa8a5120b6523e04975b1",
+    "audit_replay": {
+      "scope": "fresh processes, same machine and interpreter, six smoke examples",
+      "runs": [
+        {
+          "seed": "0",
+          "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+        },
+        {
+          "seed": "1",
+          "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+        },
+        {
+          "seed": "42",
+          "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+        },
+        {
+          "seed": "12345",
+          "sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+        }
+      ],
+      "pass_replay": true
+    },
+    "examples_sha256": "1f05c1c4d2887ec1555ac145cc3c2137c995ca9c3e36e2c715739429b0328950"
+  },
+  "exp1_near_critical_heavy_traffic": [
+    {
+      "service_rate": 1.0,
+      "eps_target": 0.001,
+      "arrival_rate_float": 0.999,
+      "m_minus_a_float": 0.0010000000000000009,
+      "observed": {
+        "utilization": 0.999,
+        "stable": true,
+        "mean_wait_queue": 998.9999999999991,
+        "mean_system_time": 999.9999999999991,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999,
+        "stable": true,
+        "mean_wait_queue": 999.0,
+        "mean_system_time": 1000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999,
+        "stable": true,
+        "mean_wait_queue": 998.9999999999991,
+        "mean_system_time": 999.9999999999991
+      },
+      "rel_err_ws_vs_ideal": 9.094947017729283e-16,
+      "rel_err_wq_vs_ideal": 9.10405106879808e-16,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1.0,
+      "eps_target": 1e-06,
+      "arrival_rate_float": 0.999999,
+      "m_minus_a_float": 1.0000000000287557e-06,
+      "observed": {
+        "utilization": 0.999999,
+        "stable": true,
+        "mean_wait_queue": 999998.9999712444,
+        "mean_system_time": 999999.9999712444,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999,
+        "stable": true,
+        "mean_wait_queue": 999999.0,
+        "mean_system_time": 1000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999,
+        "stable": true,
+        "mean_wait_queue": 999998.9999712444,
+        "mean_system_time": 999999.9999712444
+      },
+      "rel_err_ws_vs_ideal": 2.8755632229149342e-11,
+      "rel_err_wq_vs_ideal": 2.8755660984810326e-11,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1.0,
+      "eps_target": 1e-09,
+      "arrival_rate_float": 0.999999999,
+      "m_minus_a_float": 9.999999717180685e-10,
+      "observed": {
+        "utilization": 0.999999999,
+        "stable": true,
+        "mean_wait_queue": 1000000027.2819322,
+        "mean_system_time": 1000000028.2819322,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999999,
+        "stable": true,
+        "mean_wait_queue": 999999999.0,
+        "mean_system_time": 1000000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999,
+        "stable": true,
+        "mean_wait_queue": 1000000027.2819322,
+        "mean_system_time": 1000000028.2819322
+      },
+      "rel_err_ws_vs_ideal": 2.8281932234764098e-08,
+      "rel_err_wq_vs_ideal": 2.8281932263046032e-08,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1.0,
+      "eps_target": 1e-12,
+      "arrival_rate_float": 0.999999999999,
+      "m_minus_a_float": 9.999778782798785e-13,
+      "observed": {
+        "utilization": 0.999999999999,
+        "stable": true,
+        "mean_wait_queue": 1000022122208.5028,
+        "mean_system_time": 1000022122209.5028,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999999999,
+        "stable": true,
+        "mean_wait_queue": 999999999999.0,
+        "mean_system_time": 1000000000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999999,
+        "stable": true,
+        "mean_wait_queue": 1000022122208.5028,
+        "mean_system_time": 1000022122209.5028
+      },
+      "rel_err_ws_vs_ideal": 2.212220950280762e-05,
+      "rel_err_wq_vs_ideal": 2.212220950282974e-05,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1.0,
+      "eps_target": 1e-15,
+      "arrival_rate_float": 0.999999999999999,
+      "m_minus_a_float": 9.992007221626409e-16,
+      "observed": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1000799917193442.5,
+        "mean_system_time": 1000799917193443.5,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 999999999999999.0,
+        "mean_system_time": 1000000000000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1000799917193442.5,
+        "mean_system_time": 1000799917193443.5
+      },
+      "rel_err_ws_vs_ideal": 0.0007999171934435,
+      "rel_err_wq_vs_ideal": 0.0007999171934435008,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1.0,
+      "eps_target": 1e-16,
+      "arrival_rate_float": 0.9999999999999999,
+      "m_minus_a_float": 1.1102230246251565e-16,
+      "observed": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 9007199254740991.0,
+        "mean_system_time": 9007199254740992.0,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1e+16,
+        "mean_system_time": 1e+16
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 9007199254740991.0,
+        "mean_system_time": 9007199254740992.0
+      },
+      "rel_err_ws_vs_ideal": 0.0992800745259008,
+      "rel_err_wq_vs_ideal": 0.0992800745259009,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1.0,
+      "eps_target": 5e-17,
+      "arrival_rate_float": 1.0,
+      "m_minus_a_float": 0.0,
+      "observed": {
+        "utilization": 1.0,
+        "stable": false,
+        "mean_wait_queue": null,
+        "mean_system_time": null,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 1.0,
+        "stable": true,
+        "mean_wait_queue": 2e+16,
+        "mean_system_time": 2e+16
+      },
+      "exact_on_float_inputs": {
+        "utilization": 1.0,
+        "stable": false,
+        "mean_wait_queue": null,
+        "mean_system_time": null
+      },
+      "rel_err_ws_vs_ideal": null,
+      "rel_err_wq_vs_ideal": null,
+      "rel_err_ws_vs_exact_float": null,
+      "stability_mismatch_vs_ideal": true,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 0.001,
+      "arrival_rate_float": 999000000.0,
+      "m_minus_a_float": 1000000.0,
+      "observed": {
+        "utilization": 0.999,
+        "stable": true,
+        "mean_wait_queue": 9.99e-07,
+        "mean_system_time": 1e-06,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999,
+        "stable": true,
+        "mean_wait_queue": 9.99e-07,
+        "mean_system_time": 1e-06
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999,
+        "stable": true,
+        "mean_wait_queue": 9.99e-07,
+        "mean_system_time": 1e-06
+      },
+      "rel_err_ws_vs_ideal": 0.0,
+      "rel_err_wq_vs_ideal": 0.0,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 1e-06,
+      "arrival_rate_float": 999999000.0,
+      "m_minus_a_float": 1000.0,
+      "observed": {
+        "utilization": 0.999999,
+        "stable": true,
+        "mean_wait_queue": 0.000999999,
+        "mean_system_time": 0.001,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999,
+        "stable": true,
+        "mean_wait_queue": 0.000999999,
+        "mean_system_time": 0.001
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999,
+        "stable": true,
+        "mean_wait_queue": 0.000999999,
+        "mean_system_time": 0.001
+      },
+      "rel_err_ws_vs_ideal": 0.0,
+      "rel_err_wq_vs_ideal": 0.0,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 1e-09,
+      "arrival_rate_float": 999999999.0,
+      "m_minus_a_float": 1.0,
+      "observed": {
+        "utilization": 0.999999999,
+        "stable": true,
+        "mean_wait_queue": 0.999999999,
+        "mean_system_time": 1.0,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999999,
+        "stable": true,
+        "mean_wait_queue": 0.999999999,
+        "mean_system_time": 1.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999,
+        "stable": true,
+        "mean_wait_queue": 0.999999999,
+        "mean_system_time": 1.0
+      },
+      "rel_err_ws_vs_ideal": 0.0,
+      "rel_err_wq_vs_ideal": 0.0,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 1e-12,
+      "arrival_rate_float": 999999999.999,
+      "m_minus_a_float": 0.001000046730041504,
+      "observed": {
+        "utilization": 0.9999999999989999,
+        "stable": true,
+        "mean_wait_queue": 999.9532721410908,
+        "mean_system_time": 999.9532721420908,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999999999,
+        "stable": true,
+        "mean_wait_queue": 999.999999999,
+        "mean_system_time": 1000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.9999999999989999,
+        "stable": true,
+        "mean_wait_queue": 999.9532721410908,
+        "mean_system_time": 999.9532721420908
+      },
+      "rel_err_ws_vs_ideal": 4.6727857909218074e-05,
+      "rel_err_wq_vs_ideal": 4.67278579092648e-05,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 1e-15,
+      "arrival_rate_float": 999999999.999999,
+      "m_minus_a_float": 9.5367431640625e-07,
+      "observed": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1048575.999999999,
+        "mean_system_time": 1048576.0,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 999999.999999999,
+        "mean_system_time": 1000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1048575.999999999,
+        "mean_system_time": 1048576.0
+      },
+      "rel_err_ws_vs_ideal": 0.048576,
+      "rel_err_wq_vs_ideal": 0.04857600000000005,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 1e-16,
+      "arrival_rate_float": 999999999.9999999,
+      "m_minus_a_float": 1.1920928955078125e-07,
+      "observed": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 8388607.999999999,
+        "mean_system_time": 8388608.0,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 9999999.999999998,
+        "mean_system_time": 10000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 8388607.999999999,
+        "mean_system_time": 8388608.0
+      },
+      "rel_err_ws_vs_ideal": 0.1611392,
+      "rel_err_wq_vs_ideal": 0.16113919999999993,
+      "rel_err_ws_vs_exact_float": 0.0,
+      "stability_mismatch_vs_ideal": false,
+      "stability_mismatch_vs_exact_float": false
+    },
+    {
+      "service_rate": 1000000000.0,
+      "eps_target": 5e-17,
+      "arrival_rate_float": 1000000000.0,
+      "m_minus_a_float": 0.0,
+      "observed": {
+        "utilization": 1.0,
+        "stable": false,
+        "mean_wait_queue": null,
+        "mean_system_time": null,
+        "model": "stationary M/M/1"
+      },
+      "ideal_analytical": {
+        "utilization": 1.0,
+        "stable": true,
+        "mean_wait_queue": 20000000.0,
+        "mean_system_time": 20000000.0
+      },
+      "exact_on_float_inputs": {
+        "utilization": 1.0,
+        "stable": false,
+        "mean_wait_queue": null,
+        "mean_system_time": null
+      },
+      "rel_err_ws_vs_ideal": null,
+      "rel_err_wq_vs_ideal": null,
+      "rel_err_ws_vs_exact_float": null,
+      "stability_mismatch_vs_ideal": true,
+      "stability_mismatch_vs_exact_float": false
+    }
+  ],
+  "exp2_stability_boundary_and_rounding": {
+    "false_unstable_when_a_lt_m": [],
+    "boundary_cases": [
+      {
+        "label": "zero_arrival_min_service",
+        "arrival_rate": 0.0,
+        "service_rate": 1e-09,
+        "observed": {
+          "utilization": 0.0,
+          "stable": true,
+          "mean_wait_queue": 0.0,
+          "mean_system_time": 999999999.9999999,
+          "model": "stationary M/M/1"
+        },
+        "exact_on_float_inputs": {
+          "utilization": 0.0,
+          "stable": true,
+          "mean_wait_queue": 0.0,
+          "mean_system_time": 999999999.9999999
+        }
+      },
+      {
+        "label": "rho_eq_1_unit",
+        "arrival_rate": 1.0,
+        "service_rate": 1.0,
+        "observed": {
+          "utilization": 1.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null,
+          "model": "stationary M/M/1"
+        },
+        "exact_on_float_inputs": {
+          "utilization": 1.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null
+        }
+      },
+      {
+        "label": "rho_eq_1_min",
+        "arrival_rate": 1e-09,
+        "service_rate": 1e-09,
+        "observed": {
+          "utilization": 1.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null,
+          "model": "stationary M/M/1"
+        },
+        "exact_on_float_inputs": {
+          "utilization": 1.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null
+        }
+      },
+      {
+        "label": "rho_eq_1_max",
+        "arrival_rate": 1000000000.0,
+        "service_rate": 1000000000.0,
+        "observed": {
+          "utilization": 1.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null,
+          "model": "stationary M/M/1"
+        },
+        "exact_on_float_inputs": {
+          "utilization": 1.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null
+        }
+      },
+      {
+        "label": "max_rho_1e18",
+        "arrival_rate": 1000000000.0,
+        "service_rate": 1e-09,
+        "observed": {
+          "utilization": 1e+18,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null,
+          "model": "stationary M/M/1"
+        },
+        "exact_on_float_inputs": {
+          "utilization": 1e+18,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null
+        }
+      },
+      {
+        "label": "rho_eq_2",
+        "arrival_rate": 2.0,
+        "service_rate": 1.0,
+        "observed": {
+          "utilization": 2.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null,
+          "model": "stationary M/M/1"
+        },
+        "exact_on_float_inputs": {
+          "utilization": 2.0,
+          "stable": false,
+          "mean_wait_queue": null,
+          "mean_system_time": null
+        }
+      }
+    ]
+  },
+  "exp3_extreme_ratios": [
+    {
+      "label": "extreme_low_rho",
+      "status": "OK",
+      "arrival_rate": 1e-09,
+      "service_rate": 1000000000.0,
+      "a_lt_m": true,
+      "m_minus_a": 1000000000.0,
+      "observed": {
+        "utilization": 1e-18,
+        "stable": true,
+        "mean_wait_queue": 1e-27,
+        "mean_system_time": 1e-09,
+        "model": "stationary M/M/1"
+      },
+      "exact_on_float_inputs": {
+        "utilization": 1e-18,
+        "stable": true,
+        "mean_wait_queue": 1e-27,
+        "mean_system_time": 1e-09
+      },
+      "rel_err_ws": 0.0,
+      "rel_err_wq": 0.0
+    },
+    {
+      "label": "near_crit_high_scale_service_1e9_plus_1e-6",
+      "status": "RAISED",
+      "arrival_rate": 1000000000.0,
+      "service_rate": 1000000000.000001,
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid service_rate"
+    },
+    {
+      "label": "near_crit_high_scale_arrival_1e9_minus_1e-6",
+      "status": "OK",
+      "arrival_rate": 999999999.999999,
+      "service_rate": 1000000000.0,
+      "a_lt_m": true,
+      "m_minus_a": 9.5367431640625e-07,
+      "observed": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1048575.999999999,
+        "mean_system_time": 1048576.0,
+        "model": "stationary M/M/1"
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 1048575.999999999,
+        "mean_system_time": 1048576.0
+      },
+      "rel_err_ws": 0.0,
+      "rel_err_wq": 0.0
+    },
+    {
+      "label": "near_crit_high_scale_arrival_1e9_minus_1e-7",
+      "status": "OK",
+      "arrival_rate": 999999999.9999999,
+      "service_rate": 1000000000.0,
+      "a_lt_m": true,
+      "m_minus_a": 1.1920928955078125e-07,
+      "observed": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 8388607.999999999,
+        "mean_system_time": 8388608.0,
+        "model": "stationary M/M/1"
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.9999999999999999,
+        "stable": true,
+        "mean_wait_queue": 8388607.999999999,
+        "mean_system_time": 8388608.0
+      },
+      "rel_err_ws": 0.0,
+      "rel_err_wq": 0.0
+    },
+    {
+      "label": "near_crit_high_scale_arrival_1e9_minus_1e-8_rounds_to_1e9",
+      "status": "OK",
+      "arrival_rate": 1000000000.0,
+      "service_rate": 1000000000.0,
+      "a_lt_m": false,
+      "m_minus_a": 0.0,
+      "observed": {
+        "utilization": 1.0,
+        "stable": false,
+        "mean_wait_queue": null,
+        "mean_system_time": null,
+        "model": "stationary M/M/1"
+      },
+      "exact_on_float_inputs": {
+        "utilization": 1.0,
+        "stable": false,
+        "mean_wait_queue": null,
+        "mean_system_time": null
+      },
+      "rel_err_ws": null,
+      "rel_err_wq": null
+    },
+    {
+      "label": "near_crit_min_scale",
+      "status": "OK",
+      "arrival_rate": 9.99999999999999e-10,
+      "service_rate": 1e-09,
+      "a_lt_m": true,
+      "m_minus_a": 1.0339757656912846e-24,
+      "observed": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 9.671406556917023e+23,
+        "mean_system_time": 9.671406556917034e+23,
+        "model": "stationary M/M/1"
+      },
+      "exact_on_float_inputs": {
+        "utilization": 0.999999999999999,
+        "stable": true,
+        "mean_wait_queue": 9.671406556917023e+23,
+        "mean_system_time": 9.671406556917034e+23
+      },
+      "rel_err_ws": 0.0,
+      "rel_err_wq": 0.0
+    }
+  ],
+  "exp4_input_validation": [
+    {
+      "label": "bool_arrival_True",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "bool_service_False",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid service_rate"
+    },
+    {
+      "label": "nan_arrival",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "arrival_rate outside [0, 1000000000.0]"
+    },
+    {
+      "label": "inf_arrival",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "neg_inf_service",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid service_rate"
+    },
+    {
+      "label": "neg_zero_arrival",
+      "status": "ACCEPTED",
+      "output": {
+        "utilization": -0.0,
+        "stable": true,
+        "mean_wait_queue": -0.0,
+        "mean_system_time": 0.5,
+        "model": "stationary M/M/1"
+      },
+      "negative_zero_utilization": true
+    },
+    {
+      "label": "neg_tiny_arrival",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "arrival_rate outside [0, 1000000000.0]"
+    },
+    {
+      "label": "service_zero",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "service_rate outside [1e-09, 1000000000.0]"
+    },
+    {
+      "label": "service_below_1e-9",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "service_rate outside [1e-09, 1000000000.0]"
+    },
+    {
+      "label": "arrival_above_1e9",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "decimal_input",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "fraction_input",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "ordered_dict",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "string_input",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid arrival_rate"
+    },
+    {
+      "label": "missing_key",
+      "status": "RAISED",
+      "exception_type": "ValueError",
+      "exception_msg": "Invalid service_rate"
+    }
+  ]
+}
