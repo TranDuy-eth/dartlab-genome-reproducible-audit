@@ -1,0 +1,303 @@
+{
+  "audit": "V2 Track B Alpha Exact Math Audit",
+  "upstream_commit": "a548f9678b13e669c885eb9cca4d0e007c498296",
+  "python_version": "3.14.3",
+  "seed": 20261219,
+  "sympy_used": false,
+  "total_certificate_cases": 2870,
+  "all_certificates_passed": true,
+  "overall_elapsed_ms": 4375.782,
+  "overall_tracemalloc_peak_bytes": 488052,
+  "registry_summary": {
+    "release_status": "candidate_inventory_only",
+    "frozen_bounty_tag": "v0.1.0-preview",
+    "implementation_import_status": "pending_dependency_and_license_review",
+    "benchmark_execution_target": 100000
+  },
+  "defects": {
+    "zero_denominator_regex_bypass": {
+      "vulnerable_regex": "[+-]?[0-9]+(?:/[0-9]+)?",
+      "proposed_fix_regex": "[+-]?[0-9]+(?:/0*[1-9][0-9]*)?",
+      "affected_functions_count": 10,
+      "affected_functions": [
+        "rational",
+        "determinant",
+        "solve",
+        "poly",
+        "derivative",
+        "polynomial_gcd",
+        "integer_roots",
+        "recurrence",
+        "interpolate",
+        "assignment"
+      ],
+      "observed_exceptions": {
+        "rational": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "determinant": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "solve": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "poly": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "derivative": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "polynomial_gcd": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "integer_roots": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "recurrence": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "interpolate": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        },
+        "assignment": {
+          "1/0": "ZeroDivisionError",
+          "-3/00": "ZeroDivisionError",
+          "0/0": "ZeroDivisionError"
+        }
+      },
+      "fix_verified_rejected": [
+        "1/0",
+        "-3/00",
+        "0/0",
+        "+42/000",
+        "5/0"
+      ],
+      "fix_verified_accepted": [
+        "0",
+        "-5",
+        "+7",
+        "1/2",
+        "-3/04",
+        "0/1",
+        "123/456",
+        "+9/10"
+      ]
+    },
+    "string_iterable_and_universe_defects": {
+      "assignment_string_matrix_input": [
+        "12",
+        "34"
+      ],
+      "assignment_string_matrix_output": [
+        "5",
+        [
+          0,
+          1
+        ]
+      ],
+      "horn_string_facts_input": {
+        "facts": "abc",
+        "rules": [
+          [
+            "a",
+            "d"
+          ]
+        ]
+      },
+      "horn_string_facts_output": {
+        "known": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "trace": [
+          [
+            0,
+            "d"
+          ]
+        ]
+      },
+      "horn_unhashable_atoms_exception": "TypeError",
+      "horn_max_derived_universe_size": 384,
+      "horn_max_trace_length": 256
+    },
+    "boundary_cross_module_semantics": {
+      "polynomial_gcd_zeros": [],
+      "exact_math_rational_1e2": "100",
+      "exact_math_hardened_rational_1e2_exception": "ValueError",
+      "queue_mmc_float_rejected": "ValueError",
+      "queue_mmc_string_float_accepted": {
+        "status": "reference",
+        "rho": "1/4",
+        "wait_probability": "1/10",
+        "Wq": "1/15",
+        "W": "16/15"
+      }
+    }
+  },
+  "suites": {
+    "determinant": {
+      "count": 200,
+      "median_ns": 98100,
+      "p95_ns": 472100,
+      "max_ns": 965300,
+      "tracemalloc_peak_bytes": 15389,
+      "passed": 200,
+      "failed": 0
+    },
+    "solve": {
+      "count": 200,
+      "median_ns": 186150,
+      "p95_ns": 999600,
+      "max_ns": 1305800,
+      "tracemalloc_peak_bytes": 19265,
+      "passed": 200,
+      "failed": 0
+    },
+    "bezout": {
+      "count": 200,
+      "median_ns": 11200,
+      "p95_ns": 611400,
+      "max_ns": 735600,
+      "tracemalloc_peak_bytes": 6624,
+      "passed": 200,
+      "failed": 0
+    },
+    "derivative": {
+      "count": 200,
+      "median_ns": 36350,
+      "p95_ns": 101200,
+      "max_ns": 129700,
+      "tracemalloc_peak_bytes": 13202,
+      "passed": 200,
+      "failed": 0
+    },
+    "polynomial_gcd": {
+      "count": 200,
+      "median_ns": 62850,
+      "p95_ns": 194400,
+      "max_ns": 363400,
+      "tracemalloc_peak_bytes": 13872,
+      "passed": 200,
+      "failed": 0
+    },
+    "congruence": {
+      "count": 250,
+      "median_ns": 7900,
+      "p95_ns": 292000,
+      "max_ns": 408300,
+      "tracemalloc_peak_bytes": 12932,
+      "passed": 250,
+      "failed": 0
+    },
+    "integer_roots": {
+      "count": 200,
+      "median_ns": 562300,
+      "p95_ns": 1089600,
+      "max_ns": 1466300,
+      "tracemalloc_peak_bytes": 7462,
+      "passed": 200,
+      "failed": 0
+    },
+    "recurrence": {
+      "count": 200,
+      "median_ns": 2750200,
+      "p95_ns": 13177500,
+      "max_ns": 19407100,
+      "tracemalloc_peak_bytes": 54001,
+      "passed": 200,
+      "failed": 0
+    },
+    "interpolate": {
+      "count": 200,
+      "median_ns": 225250,
+      "p95_ns": 1091800,
+      "max_ns": 1479600,
+      "tracemalloc_peak_bytes": 33362,
+      "passed": 200,
+      "failed": 0
+    },
+    "horn": {
+      "count": 200,
+      "median_ns": 10750,
+      "p95_ns": 22400,
+      "max_ns": 32800,
+      "tracemalloc_peak_bytes": 488052,
+      "passed": 200,
+      "failed": 0
+    },
+    "dpll": {
+      "count": 200,
+      "median_ns": 56800,
+      "p95_ns": 268900,
+      "max_ns": 567300,
+      "tracemalloc_peak_bytes": 73809,
+      "passed": 200,
+      "failed": 0
+    },
+    "assignment": {
+      "count": 200,
+      "median_ns": 548750,
+      "p95_ns": 17498300,
+      "max_ns": 21599200,
+      "tracemalloc_peak_bytes": 201527,
+      "passed": 200,
+      "failed": 0
+    },
+    "exact_game_2x2": {
+      "count": 300,
+      "median_ns": 195150,
+      "p95_ns": 427200,
+      "max_ns": 600900,
+      "tracemalloc_peak_bytes": 18153,
+      "passed": 300,
+      "failed": 0
+    },
+    "queue_mmc": {
+      "count": 50,
+      "median_ns": 48700,
+      "p95_ns": 111000,
+      "max_ns": 237400,
+      "tracemalloc_peak_bytes": 4013,
+      "passed": 50,
+      "failed": 0
+    },
+    "ramsey_pruned": {
+      "count": 20,
+      "median_ns": 102650,
+      "p95_ns": 2949400,
+      "max_ns": 2995700,
+      "tracemalloc_peak_bytes": 21840,
+      "passed": 20,
+      "failed": 0
+    },
+    "resilience": {
+      "count": 50,
+      "median_ns": 213350,
+      "p95_ns": 1174800,
+      "max_ns": 1692000,
+      "tracemalloc_peak_bytes": 11440,
+      "passed": 50,
+      "failed": 0
+    }
+  }
+}
